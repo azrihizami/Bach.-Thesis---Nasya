@@ -4,7 +4,7 @@ The software that you should install:
 3. FEMM - to run the electromagnetic FE analysis
 
 The files provided should be placed in your PC (anywhere of your preference). The files and folders are:
-1. The proposal "Proposal SPMSM Inset PM - Masters" - Read to understand the context of the project
+1. The proposal "Proposal SPMSM Inset PM - Masters" - Read to understand the context of the project (Link to the doc: https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fazrihizami%2FBach.-Thesis---Nasya%2Frefs%2Fheads%2Fmain%2FProposal%2520SPMSM%2520Inset%2520PM%2520-%2520Masters.docx&wdOrigin=BROWSELINK)
 2. Folder "MotorXP_PM_v1.2_MATLAB" - The tools to create motor geometry (The link to the folder: https://1drv.ms/f/c/2d43719106f0b86a/ErqZQSjFQPlLhjSZ7OcvenMBTMwWadijPlxh3RGvWH6Lbg?e=1m1i5j)
 
 
