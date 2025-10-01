@@ -5,7 +5,7 @@ The software that you should install:
 
 The files provided should be placed in your PC (anywhere of your preference). The files and folders are:
 1. The proposal "Proposal SPMSM Inset PM - Masters" - Read to understand the context of the project
-2. Folder "MotorXP_PM_v1.2_MATLAB" - The tools to create motor geometry
+2. Folder "MotorXP_PM_v1.2_MATLAB" - The tools to create motor geometry (The link to the folder: https://1drv.ms/f/c/2d43719106f0b86a/ErqZQSjFQPlLhjSZ7OcvenMBTMwWadijPlxh3RGvWH6Lbg?e=1m1i5j)
 
 
 Steps: (Watch video recordings: https://screenrec.com/share/xm58W4oDvE)
